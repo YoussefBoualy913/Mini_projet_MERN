@@ -73,7 +73,7 @@ const handleDelte = async (e) =>{
 
 
   return (
-    <div className="min-h-screen bg-base-200 ">
+    <div className="min-h-screen bg-base-200"  data-theme="coffee" >
         <div className="container mx-auto px-4 py-8">
              
              <div className=" flex items-center justify-between mb-6">

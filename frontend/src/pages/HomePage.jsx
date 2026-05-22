@@ -39,7 +39,7 @@ const HomePage = () => {
   return (
   
 
-    <div className="min-h-screen">
+    <div className="min-h-screen" data-theme="coffee">
       <Navbar/>
       {isRateLimited &&  <RateLimitedUI />}
 

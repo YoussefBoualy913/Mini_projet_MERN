@@ -5,6 +5,7 @@ import toast  from "react-hot-toast";
 import api from "../lib/axios";
 
 const UserCard = ({user,setUsers}) => {
+   
    const handeleDellet = async (e,id) =>{
         e.preventDefault();
 
@@ -21,7 +22,7 @@ const UserCard = ({user,setUsers}) => {
 
 
   return (
-<Link to={`/user/${user._id} `} className="card bg-base-100 hover:shadow-lg transition-all durintion-200 border-t-4 border-solid border-[#00FF9D]">
+<Link to={`/user/${user._id} `} className="card bg-base-100 hover:shadow-lg transition-all durintion-200 border-t-4 border-solid border-[#00FF9D]"  >
 <div className="card-body">
     <h3  className ="card-title text-base-content">{user.name}  </h3>
     <p className="text-base-content/70 line-clamp-3 ">{user.email}</p>
