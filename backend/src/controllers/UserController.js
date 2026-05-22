@@ -30,7 +30,7 @@ export async  function create(req,res){
      await newUser.save();
           res.status(201).json({message:"user creted avec sucsuful"});
     } catch (error) {
-     res.status(500).json({message:"errur en cree de user",errur});
+     res.status(500).json({message:"errur en cree de user",error});
     }
 };
 
